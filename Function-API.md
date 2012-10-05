@@ -1,7 +1,4 @@
-Since this library implements the [Event Socket Library](http://wiki.freeswitch.org/wiki/Event_Socket_Library)
-interface, the API is the same as on that page. The code is also ___heavily___ commented describing each
-function in full. However, since some function prototypes changed slightly in translation, and for quick
-reference, all functions are listed below in the form `function_name(param1 {type1}, ..., paramN {typeN})`:
+Since this library implements the [Event Socket Library](http://wiki.freeswitch.org/wiki/Event_Socket_Library) interface, the API is the same as on that page. The code is also ___heavily___ commented describing each function in full. However, since some function prototypes changed slightly in translation, and for quick reference, all functions are listed below in the form `function_name(param1 {type1}, ..., paramN {typeN})`:
 
 #### `esl` (Module Export)
 
@@ -59,4 +56,5 @@ reference, all functions are listed below in the form `function_name(param1 {typ
   * `options` defaults to the following:
    - `{ port: 8022, host: '127.0.0.1', server: null }`
    - If server is specified it will be used instead of creating a server (and port/host will be ignored)
-   - __WARNING:__ Only pass a `server` after its [`listening`](http://nodejs.org/api/net.html#net_event_listening) event has been fired.
+   - __WARNING:__ Only pass a `server` after its
+    [`listening`](http://nodejs.org/api/net.html#net_event_listening) event has been fired.
