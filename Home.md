@@ -2,8 +2,8 @@
 
 * Driver
  - [[Introduction]]
- - [[Interface]]
+ - [[Interface]]> [Wiki](Home) ▸ **Gallery**
 * API
- - [Functions](Function-API/)
- - [Events](Event-API/)
-* [License](License:-Mozilla-Public-License-Version-2.0/)
+ - [Functions](https://github.com/englercj/node-esl/wiki/Function-API)
+ - [Events](https://github.com/englercj/node-esl/wiki/Event-API)
+* [License](https://github.com/englercj/node-esl/wiki/License:-Mozilla-Public-License-Version-2.0)
