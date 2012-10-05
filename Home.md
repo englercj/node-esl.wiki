@@ -2,7 +2,7 @@
 
 * Driver
  - [[Introduction]]
- - [[Interface]]> [Wiki](Home) ▸ **Gallery**
+ - [[Interface]]
 * API
  - [Functions](https://github.com/englercj/node-esl/wiki/Function-API)
  - [Events](https://github.com/englercj/node-esl/wiki/Event-API)
