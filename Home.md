@@ -1,7 +1,7 @@
 ### Table of Contents
 
 * Driver
- - [Introduction]()
+ - [Introduction](https://github.com/englercj/node-esl/wiki/Introduction)
  - [Interface Quirks](https://github.com/englercj/node-esl/wiki/Interface)
 * API
  - [Functions](https://github.com/englercj/node-esl/wiki/Function-API)
