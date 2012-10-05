@@ -1,19 +1,10 @@
 ## Overview
 
-Below is a comprehensive list of the events that the library can emit, along with parameters,
-and description.
+Below is a comprehensive list of the events that the library can emit, along with parameters, and description.
 
-Both the `esl.Connection` and `esl.Server` objects use
-[`EventEmitter2`](https://github.com/hij1nx/EventEmitter2) to send namespaced events.
-For example every event raises the `esl::event::EVENT_NAME::EVENT_UUID` event, where `EVENT_NAME`
-is the name of the event and `EVENT_UUID` is the uuid of the event. Listening to `esl::event::**`
-will give you every event with any name with any uuid; whereas `esl::event::MESSAGE::*` will give
-you only each MESSAGE event, reguardless of uuid.
+Both the `esl.Connection` and `esl.Server` objects use [`EventEmitter2`](https://github.com/hij1nx/EventEmitter2) to send namespaced events. For example every event raises the `esl::event::EVENT_NAME::EVENT_UUID` event, where `EVENT_NAME` is the name of the event and `EVENT_UUID` is the uuid of the event. Listening to `esl::event::**` will give you every event with any name with any uuid; whereas `esl::event::MESSAGE::*` will give you only each MESSAGE event, reguardless of uuid.
 
-Note that two asterisks (`'**'`) with match anything accross multiple delimiters (`'::'`); while
-one asterisk does not match accross delimiters. That is `esl::**` will match `esl::connect`,
-`esl::event::EVENT_NAME`, etc.; while `esl::*` will only match `esl::connect`, `esl::ready`,
-and `esl::end`.
+Note that two asterisks (`'**'`) with match anything accross multiple delimiters (`'::'`); while one asterisk does not match accross delimiters. That is `esl::**` will match `esl::connect`, `esl::event::EVENT_NAME`, etc.; while `esl::*` will only match `esl::connect`, `esl::ready`, and `esl::end`.
 
 All the events are listed in the form:
 
