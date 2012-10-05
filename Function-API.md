@@ -1,3 +1,5 @@
+> [Wiki](Home) ▸ **Functions**
+
 Since this library implements the [Event Socket Library](http://wiki.freeswitch.org/wiki/Event_Socket_Library) interface, the API is the same as on that page. The code is also ___heavily___ commented describing each function in full. However, since some function prototypes changed slightly in translation, and for quick reference, all functions are listed below in the form `function_name(param1 {type1}, ..., paramN {typeN})`:
 
 #### `esl` (Module Export)
