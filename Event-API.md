@@ -1,3 +1,5 @@
+> [Wiki](Home) ▸ **Events**
+
 ## Overview
 
 Below is a comprehensive list of the events that the library can emit, along with parameters, and description.
