@@ -12,47 +12,47 @@ Since this library implements the [Event Socket Library](http://wiki.freeswitch.
 #### `esl.Connection`
 
  - `Connection(host {string}, port {number}, password {string}[, readyCallback {function}]);` (ctor)
-  * callback: `function() {}`
+   * callback: `function() {}`
  - `Connection(socket {net.Socket}[, readyCallback {function}]);` (ctor)
-  * callback: `function() {}`
+   * callback: `function() {}`
  - `socketDescriptor();`
  - `connected()`
  - `getInfo()`
  - `send(command {string}, args {object})`
  - `sendRecv(command {string}[, args {object}][, body {string}][, callback {function}])`
-  * callback: `function(event {esl.Event}) {}`
+   * callback: `function(event {esl.Event}) {}`
  - `api(command {string}[, args {array}][, callback {function}])`
-  * callback: `function(event {esl.Event}) {}`
+   * callback: `function(event {esl.Event}) {}`
  - `bgapi(command {string}[, args {array}][, callback {function}])`
-  * callback: `function(event {esl.Event}) {}`
+   * callback: `function(event {esl.Event}) {}`
  - `sendEvent(name {string}, event {esl.Event}[, callback {function}])`
-  * callback: `function(event {esl.Event}) {}`
+   * callback: `function(event {esl.Event}) {}`
  - `recvEvent(callback {function})`
-  * callback: `function(event {esl.Event}) {}`
+   * callback: `function(event {esl.Event}) {}`
  - `recvEventTimed(ms {number}[, callback {function}])`
-  * callback: `function([event {esl.Event}]) {}` (event is `undefined` if a timeout occurred)
+   * callback: `function([event {esl.Event}]) {}` (event is `undefined` if a timeout occurred)
  - `filter(header {string}, value {string}[, callback {function}])`
-  * callback: `function(event {esl.Event}) {}`
+   * callback: `function(event {esl.Event}) {}`
  - `events(type {string:'plain'|'xml'|'json'}, events {string,array}[, callback {function}])`
-  * callback: `function(event {esl.Event}) {}`
+   * callback: `function(event {esl.Event}) {}`
  - `execute(app {string}, arg {string}, uuid {string}[, callback {function}])`
-  * callback: `function(event {esl.Event}) {}`
+   * callback: `function(event {esl.Event}) {}`
  - `executeAsync(app {string}, arg {string}, uuid {string}[, callback {function}])`
-  * callback: `function(event {esl.Event}) {}`
+   * callback: `function(event {esl.Event}) {}`
  - `setAsyncExecute(value {boolean})`
  - `setEventLock(value {boolean})`
  - `disconnect()`
  - `auth([callback {function}])`
-  * callback: `function([error {Error}]) {}`
+   * callback: `function([error {Error}]) {}`
  - `subscribe(events {string|array}[, callback {function}])`
-  * callback: `function(event {esl.Event}) {}`
+   * callback: `function(event {esl.Event}) {}`
  - `show(item {string}[, format {string}][, callback {function}])`
-  * `format` can be `'json'`, `'xml'`, or `'delim <sep>'` where `<sep>` is your delimeter; like `'delim ,'`.
-   - This will default to `'json'` and is recommended to stay that way
-  * callback: `function(error {Error}, data {object}, rawData {string}) {}`
-   - `error` is null if no error occurred
-   - `data` is the parsed value of the returned data
-   - `rawData` is the raw data string returned
+   * `format` can be `'json'`, `'xml'`, or `'delim <sep>'` where `<sep>` is your delimeter; like `'delim ,'`.
+     - This will default to `'json'` and is recommended to stay that way
+   * callback: `function(error {Error}, data {object}, rawData {string}) {}`
+     - `error` is null if no error occurred
+     - `data` is the parsed value of the returned data
+     - `rawData` is the raw data string returned
  - `originate(profile {string}, gateway {string}, number {string}[, app {string}][, sync {boolean}][, callback {function}])`
   * callback: `function(event {esl.Event}) {}`
  - `message(to {string}, from {string}, profile {string}, body {string}[, subject {string}][, callback])`
