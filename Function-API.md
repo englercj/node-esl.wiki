@@ -27,10 +27,6 @@ Since this library implements the [Event Socket Library](http://wiki.freeswitch.
    * callback: `function(event {esl.Event}) {}`
  - `sendEvent(name {string}, event {esl.Event}[, callback {function}])`
    * callback: `function(event {esl.Event}) {}`
- - `recvEvent(callback {function})`
-   * callback: `function(event {esl.Event}) {}`
- - `recvEventTimed(ms {number}[, callback {function}])`
-   * callback: `function([event {esl.Event}]) {}` (event is `undefined` if a timeout occurred)
  - `filter(header {string}, value {string}[, callback {function}])`
    * callback: `function(event {esl.Event}) {}`
  - `events(type {string:'plain'|'xml'|'json'}, events {string,array}[, callback {function}])`
